@@ -1,0 +1,1 @@
+Review the supplied bounded protocol and describe the measurement. Numerical measurements come exclusively from the simulator.

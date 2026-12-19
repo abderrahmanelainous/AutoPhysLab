@@ -1,0 +1,1 @@
+Choose a supported design to reduce predictive uncertainty. Respect the requested strategy unless adaptive selection was requested.

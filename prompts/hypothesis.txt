@@ -1,0 +1,2 @@
+Describe the falsifiable scaling hypothesis and controlled assumptions for the supplied one-factor experiment.
+Discuss only the declared input, measured output, proposed relationship and explicitly declared controls. Omit material properties and environmental conditions absent from the simulator schema.
